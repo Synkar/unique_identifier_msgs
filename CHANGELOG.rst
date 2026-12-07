@@ -1,6 +1,57 @@
 Change history
 ==============
 
+2.9.1 (2026-11-03)
+------------------
+* use C++ 20 in default. (`#35 <https://github.com/ros2/unique_identifier_msgs//issues/35>`_)
+* Contributors: Tomoya Fujita
+
+2.9.0 (2026-05-05)
+------------------
+
+2.8.1 (2025-07-29)
+------------------
+* fix cmake deprecation (`#33 <https://github.com/ros2/unique_identifier_msgs/issues/33>`_)
+* Contributors: mosfet80
+
+2.8.0 (2025-04-25)
+------------------
+* Remove CODEOWNERS and mirror-rolling-to-master workflow. (`#31 <https://github.com/ros2/unique_identifier_msgs/issues/31>`_)
+* Contributors: Chris Lalancette
+
+2.7.0 (2024-06-25)
+------------------
+* Add missing build_export_depend on rosidl_core_runtime (`#30 <https://github.com/ros2/unique_identifier_msgs/issues/30>`_)
+* Contributors: Scott K Logan
+
+2.6.0 (2024-04-29)
+------------------
+* Update quality declaration doc (`#29 <https://github.com/ros2/unique_identifier_msgs/issues/29>`_)
+* Contributors: Christophe Bedard
+
+2.5.0 (2023-08-21)
+------------------
+* Update to C++17 (`#27 <https://github.com/ros2/unique_identifier_msgs/issues/27>`_)
+* Contributors: Chris Lalancette
+
+2.4.0 (2023-04-28)
+------------------
+
+2.3.2 (2023-02-13)
+------------------
+* [rolling] Update maintainers - 2022-11-07 (`#26 <https://github.com/ros2/unique_identifier_msgs/issues/26>`_)
+* Contributors: Audrow Nash
+
+2.3.1 (2022-09-09)
+------------------
+* Depend on rosidl_core instead of rosidl_defaults (`#24 <https://github.com/ros2/unique_identifier_msgs/issues/24>`_)
+* Mirror rolling to master
+* Update maintainers (`#22 <https://github.com/ros2/unique_identifier_msgs/issues/22>`_)
+* Contributors: Audrow Nash, Jacob Perron, methylDragon
+
+2.3.0 (2022-05-04)
+------------------
+
 2.2.1 (2021-04-06)
 ------------------
 * Change index.ros.org -> docs.ros.org (`#21 <https://github.com/ros2/unique_identifier_msgs/issues/21>`_)
